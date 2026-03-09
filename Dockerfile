@@ -11,7 +11,7 @@ WORKDIR /app
 RUN pip3 install flask
 
 # Mengubah izin akses file app.py agar bisa dieksekusi (executable)
-RUN chmod +x /app/app.py
+RUN chmod +x app.py
 
 # Perintah utama yang akan dijalankan otomatis saat container dinyalakan (menjalankan aplikasi)
 CMD ["python3", "app.py"]
